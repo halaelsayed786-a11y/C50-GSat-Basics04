@@ -80,7 +80,7 @@ namespace LibraryAssignment
           
             #endregion*/
 
-            #region 9
+            /*#region 9
             //Write a method bool TryGetPrice(string title, out double price) that returns true and setsprice to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it and print the price if found
             //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Callit once with only a title, and once passing both a title and pages.
 
@@ -94,7 +94,14 @@ namespace LibraryAssignment
                 Console.WriteLine($"Not found, price = {missingPrice}"); // price = 0
             }
             PrintBookInfo("Clean Code");                        // pages defaults to 300
-            PrintBookInfo("Clean Code", 464);
+            PrintBookInfo("Clean Code", 464);*//*
+            #endregion*/
+
+            #region 10
+            //Using the PrintBookInfo method from the question above, call it by naming theparameters, passing pages before title.
+            Console.WriteLine(" Q10 ");
+            PrintBookInfo(pages: 464, title: "Clean Code");
+
             #endregion
             static void PrintBookInfo(string title, int pages = 300)
             {
