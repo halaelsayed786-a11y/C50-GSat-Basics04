@@ -81,9 +81,10 @@ namespace LibraryAssignment
             #endregion*/
 
             #region 9
-            //Write a method bool TryGetPrice(string title, out double price) that returns true and setsprice to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
+            //Write a method bool TryGetPrice(string title, out double price) that returns true and setsprice to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it and print the price if found
+            //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Callit once with only a title, and once passing both a title and pages.
 
-            Console.WriteLine(" Q9 ");
+                        Console.WriteLine(" Q9 ");
             if (TryGetPrice("Clean Code", out double foundPrice))
             {
                 Console.WriteLine(foundPrice);                  // 25.5
@@ -92,7 +93,13 @@ namespace LibraryAssignment
             {
                 Console.WriteLine($"Not found, price = {missingPrice}"); // price = 0
             }
+            PrintBookInfo("Clean Code");                        // pages defaults to 300
+            PrintBookInfo("Clean Code", 464);
             #endregion
+            static void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine($"Title: {title}, Pages: {pages}");
+            }
             static bool TryGetPrice(string title, out double price)
             {
                 if (title == "Clean Code")
