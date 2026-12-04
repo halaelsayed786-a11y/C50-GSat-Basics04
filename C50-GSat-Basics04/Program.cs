@@ -32,14 +32,14 @@ namespace LibraryAssignment
             PrintWelcomeMessage();
             #endregion*/
 
-           /* #region 4
+            /* #region 4
 
-            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with"Clean Code".
-            Console.WriteLine(" Q4 ");
-            PrintBookTitle("Clean Code");
-            #endregion*/
+             //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with"Clean Code".
+             Console.WriteLine(" Q4 ");
+             PrintBookTitle("Clean Code");
+             #endregion*/
 
-            #region 5
+            /*#region 5
 
             //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variableint pages = 400; and print pages afterward. What do you expect to see, and why?
 
@@ -50,7 +50,20 @@ namespace LibraryAssignment
                                                                 // Why: int is a value type. The method receives a COPY of pages,
                                                                 // so adding 50 changes only the copy, not the original variable.
 
+            #endregion*/
+
+            #region 6
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call itwith double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect tosee, and why?
+            Console.WriteLine(" Q6 ");
+            double[] discountPrices = { 25.5, 40.0 };
+            ApplyDiscount(discountPrices);
+            Console.WriteLine(discountPrices[0]);               // 20.5
+                                                                // Why: arrays are reference types. The method receives a copy of the REFERENCE (address), but both copies point to the same vaue on the heap
             #endregion
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5;
+            }
 
             static void AddBonusPages(int pages)
             {
