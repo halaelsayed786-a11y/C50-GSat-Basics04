@@ -32,12 +32,30 @@ namespace LibraryAssignment
             PrintWelcomeMessage();
             #endregion*/
 
-            #region 4
+           /* #region 4
 
             //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with"Clean Code".
             Console.WriteLine(" Q4 ");
             PrintBookTitle("Clean Code");
+            #endregion*/
+
+            #region 5
+
+            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variableint pages = 400; and print pages afterward. What do you expect to see, and why?
+
+            Console.WriteLine(" Q5 ");
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine(pages);                           // 400
+                                                                // Why: int is a value type. The method receives a COPY of pages,
+                                                                // so adding 50 changes only the copy, not the original variable.
+
             #endregion
+
+            static void AddBonusPages(int pages)
+            {
+                pages += 50;
+            }
             static void PrintBookTitle(string title)
             {
                 Console.WriteLine("Book title: " + title);
