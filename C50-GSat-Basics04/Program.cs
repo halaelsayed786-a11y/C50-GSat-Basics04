@@ -24,13 +24,25 @@ namespace LibraryAssignment
             Console.WriteLine(shelfCopies[1, 0]);                   //1
             #endregion*/
 
-            #region 3
+            /*#region 3
 
 
             //Write a method called PrintWelcomeMessage that takes no parameters and prints"Welcome to the Library!". Call it from Main.
             Console.WriteLine(" Q3 ");
             PrintWelcomeMessage();
+            #endregion*/
+
+            #region 4
+
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with"Clean Code".
+            Console.WriteLine(" Q4 ");
+            PrintBookTitle("Clean Code");
             #endregion
+            static void PrintBookTitle(string title)
+            {
+                Console.WriteLine("Book title: " + title);
+            }
+
         }
         static void PrintWelcomeMessage()
         {
