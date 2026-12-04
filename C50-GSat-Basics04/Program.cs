@@ -70,7 +70,7 @@ namespace LibraryAssignment
                                                                 // Difference from Q5: with ref the method works on the ORIGINAL variable , so the change persists (450 instead of 400).
             #endregion*/
 
-            #region 8
+            /*#region 8
             //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with anew array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Lengthafterward.
             Console.WriteLine(" Q8 ");
             double[] prices = { 25.5, 40.0, 33.75 };
@@ -78,7 +78,33 @@ namespace LibraryAssignment
             Console.WriteLine(prices.Length);                   // 3
             // prices originally had 3 items too, so Length is 3 either way.
           
+            #endregion*/
+
+            #region 9
+            //Write a method bool TryGetPrice(string title, out double price) that returns true and setsprice to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
+
+            Console.WriteLine(" Q9 ");
+            if (TryGetPrice("Clean Code", out double foundPrice))
+            {
+                Console.WriteLine(foundPrice);                  // 25.5
+            }
+            if (!TryGetPrice("Unknown Book", out double missingPrice))
+            {
+                Console.WriteLine($"Not found, price = {missingPrice}"); // price = 0
+            }
             #endregion
+            static bool TryGetPrice(string title, out double price)
+            {
+                if (title == "Clean Code")
+                {
+                    price = 25.5;
+                    return true;
+                }
+
+                price = 0;
+                return false;
+            }
+
             static void ReplaceArray(ref double[] prices)
             {
                 prices = new double[] { 10.0, 12.5, 15.0 };
