@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 
 namespace LibraryAssignment
 {
@@ -52,14 +53,40 @@ namespace LibraryAssignment
 
             #endregion*/
 
-            #region 6
+            /*#region 6
             //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call itwith double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect tosee, and why?
             Console.WriteLine(" Q6 ");
             double[] discountPrices = { 25.5, 40.0 };
             ApplyDiscount(discountPrices);
             Console.WriteLine(discountPrices[0]);               // 20.5
                                                                 // Why: arrays are reference types. The method receives a copy of the REFERENCE (address), but both copies point to the same vaue on the heap
+            #endregion*/
+            /*#region 7
+            //ewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.Call it and print pages afterward. How is the result different from question 5?
+            Console.WriteLine(" Q7 ");
+            int pages2 = 400;
+            AddBonusPagesByRef(ref pages2);
+            Console.WriteLine(pages2);                          // 450
+                                                                // Difference from Q5: with ref the method works on the ORIGINAL variable , so the change persists (450 instead of 400).
+            #endregion*/
+
+            #region 8
+            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with anew array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Lengthafterward.
+            Console.WriteLine(" Q8 ");
+            double[] prices = { 25.5, 40.0, 33.75 };
+            ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length);                   // 3
+            // prices originally had 3 items too, so Length is 3 either way.
+          
             #endregion
+            static void ReplaceArray(ref double[] prices)
+            {
+                prices = new double[] { 10.0, 12.5, 15.0 };
+            }
+            static void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
             static void ApplyDiscount(double[] prices)
             {
                 prices[0] -= 5;
